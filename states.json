@@ -4,11 +4,249 @@
   "note": "One PMTiles file per state. The app downloads a chosen state once during setup, keeps it on the device, and reads it offline with byte range requests.",
   "states": [
     {
+      "code": "AL",
+      "name": "Alabama",
+      "file": "alabama.pmtiles",
+      "bytes": 211663903,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/alabama.pmtiles"
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "file": "alaska.pmtiles",
+      "bytes": 324554170,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/alaska.pmtiles"
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "file": "arkansas.pmtiles",
+      "bytes": 151996730,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/arkansas.pmtiles"
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "file": "connecticut.pmtiles",
+      "bytes": 98020185,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/connecticut.pmtiles"
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "file": "delaware.pmtiles",
+      "bytes": 25563150,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/delaware.pmtiles"
+    },
+    {
+      "code": "DC",
+      "name": "District Of Columbia",
+      "file": "district-of-columbia.pmtiles",
+      "bytes": 7929871,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/district-of-columbia.pmtiles"
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "file": "hawaii.pmtiles",
+      "bytes": 22010554,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/hawaii.pmtiles"
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "file": "idaho.pmtiles",
+      "bytes": 190710124,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/idaho.pmtiles"
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "file": "indiana.pmtiles",
+      "bytes": 221566395,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/indiana.pmtiles"
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "file": "iowa.pmtiles",
+      "bytes": 174833014,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/iowa.pmtiles"
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "file": "kansas.pmtiles",
+      "bytes": 173328258,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/kansas.pmtiles"
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "file": "kentucky.pmtiles",
+      "bytes": 172017653,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/kentucky.pmtiles"
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "file": "louisiana.pmtiles",
+      "bytes": 183954357,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/louisiana.pmtiles"
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "file": "maine.pmtiles",
+      "bytes": 126658549,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/maine.pmtiles"
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "file": "maryland.pmtiles",
+      "bytes": 153021342,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/maryland.pmtiles"
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "file": "minnesota.pmtiles",
+      "bytes": 357710673,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/minnesota.pmtiles"
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "file": "mississippi.pmtiles",
+      "bytes": 128872354,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/mississippi.pmtiles"
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "file": "missouri.pmtiles",
+      "bytes": 282524561,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/missouri.pmtiles"
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "file": "montana.pmtiles",
+      "bytes": 192404600,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/montana.pmtiles"
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "file": "nebraska.pmtiles",
+      "bytes": 141976111,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/nebraska.pmtiles"
+    },
+    {
       "code": "NV",
       "name": "Nevada",
       "file": "nevada.pmtiles",
       "bytes": 135741565,
       "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/nevada.pmtiles"
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "file": "new-hampshire.pmtiles",
+      "bytes": 83180390,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/new-hampshire.pmtiles"
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "file": "new-jersey.pmtiles",
+      "bytes": 143825755,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/new-jersey.pmtiles"
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "file": "new-mexico.pmtiles",
+      "bytes": 178028893,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/new-mexico.pmtiles"
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "file": "north-dakota.pmtiles",
+      "bytes": 171858418,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/north-dakota.pmtiles"
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "file": "oklahoma.pmtiles",
+      "bytes": 225936618,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/oklahoma.pmtiles"
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "file": "oregon.pmtiles",
+      "bytes": 271775913,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/oregon.pmtiles"
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "file": "rhode-island.pmtiles",
+      "bytes": 26381631,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/rhode-island.pmtiles"
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "file": "south-carolina.pmtiles",
+      "bytes": 198053600,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/south-carolina.pmtiles"
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "file": "south-dakota.pmtiles",
+      "bytes": 97810098,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/south-dakota.pmtiles"
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "file": "tennessee.pmtiles",
+      "bytes": 223897947,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/tennessee.pmtiles"
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "file": "utah.pmtiles",
+      "bytes": 175039470,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/utah.pmtiles"
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "file": "vermont.pmtiles",
+      "bytes": 53885004,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/vermont.pmtiles"
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "file": "west-virginia.pmtiles",
+      "bytes": 131398825,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/west-virginia.pmtiles"
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "file": "wyoming.pmtiles",
+      "bytes": 161194838,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/wyoming.pmtiles"
     }
   ]
 }
