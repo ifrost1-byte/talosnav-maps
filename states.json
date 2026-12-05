@@ -326,6 +326,13 @@
       "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/vermont.pmtiles"
     },
     {
+      "code": "VA",
+      "name": "Virginia",
+      "file": "virginia.pmtiles",
+      "bytes": 345792697,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/virginia.pmtiles"
+    },
+    {
       "code": "WV",
       "name": "West Virginia",
       "file": "west-virginia.pmtiles",
