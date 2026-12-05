@@ -347,6 +347,13 @@
       "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/west-virginia.pmtiles"
     },
     {
+      "code": "WI",
+      "name": "Wisconsin",
+      "file": "wisconsin.pmtiles",
+      "bytes": 305735135,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/wisconsin.pmtiles"
+    },
+    {
       "code": "WY",
       "name": "Wyoming",
       "file": "wyoming.pmtiles",
