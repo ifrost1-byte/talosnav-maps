@@ -249,6 +249,13 @@
       "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/north-dakota.pmtiles"
     },
     {
+      "code": "OH",
+      "name": "Ohio",
+      "file": "ohio.pmtiles",
+      "bytes": 352267049,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/ohio.pmtiles"
+    },
+    {
       "code": "OK",
       "name": "Oklahoma",
       "file": "oklahoma.pmtiles",
