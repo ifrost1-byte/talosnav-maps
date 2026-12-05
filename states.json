@@ -333,6 +333,13 @@
       "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/virginia.pmtiles"
     },
     {
+      "code": "WA",
+      "name": "Washington",
+      "file": "washington.pmtiles",
+      "bytes": 300652486,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/washington.pmtiles"
+    },
+    {
       "code": "WV",
       "name": "West Virginia",
       "file": "west-virginia.pmtiles",
