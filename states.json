@@ -32,6 +32,13 @@
       "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/arkansas.pmtiles"
     },
     {
+      "code": "CA",
+      "name": "California",
+      "file": "california.pmtiles",
+      "bytes": 693463036,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/california.pmtiles"
+    },
+    {
       "code": "CT",
       "name": "Connecticut",
       "file": "connecticut.pmtiles",
