@@ -67,6 +67,13 @@
       "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/district-of-columbia.pmtiles"
     },
     {
+      "code": "FL",
+      "name": "Florida",
+      "file": "florida.pmtiles",
+      "bytes": 649344104,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/florida.pmtiles"
+    },
+    {
       "code": "HI",
       "name": "Hawaii",
       "file": "hawaii.pmtiles",
