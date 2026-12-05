@@ -74,6 +74,13 @@
       "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/florida.pmtiles"
     },
     {
+      "code": "GA",
+      "name": "Georgia",
+      "file": "georgia.pmtiles",
+      "bytes": 324569031,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/georgia.pmtiles"
+    },
+    {
       "code": "HI",
       "name": "Hawaii",
       "file": "hawaii.pmtiles",
