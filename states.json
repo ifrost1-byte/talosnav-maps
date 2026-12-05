@@ -151,6 +151,13 @@
       "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/maryland.pmtiles"
     },
     {
+      "code": "MA",
+      "name": "Massachusetts",
+      "file": "massachusetts.pmtiles",
+      "bytes": 166599401,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/massachusetts.pmtiles"
+    },
+    {
       "code": "MN",
       "name": "Minnesota",
       "file": "minnesota.pmtiles",
