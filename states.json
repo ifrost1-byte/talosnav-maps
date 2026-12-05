@@ -228,6 +228,13 @@
       "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/new-mexico.pmtiles"
     },
     {
+      "code": "NY",
+      "name": "New York",
+      "file": "new-york.pmtiles",
+      "bytes": 320850891,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/new-york.pmtiles"
+    },
+    {
       "code": "ND",
       "name": "North Dakota",
       "file": "north-dakota.pmtiles",
