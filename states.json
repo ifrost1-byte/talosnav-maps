@@ -270,6 +270,13 @@
       "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/oregon.pmtiles"
     },
     {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "file": "pennsylvania.pmtiles",
+      "bytes": 363047769,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/pennsylvania.pmtiles"
+    },
+    {
       "code": "RI",
       "name": "Rhode Island",
       "file": "rhode-island.pmtiles",
