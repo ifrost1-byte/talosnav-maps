@@ -235,6 +235,13 @@
       "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/new-york.pmtiles"
     },
     {
+      "code": "NC",
+      "name": "North Carolina",
+      "file": "north-carolina.pmtiles",
+      "bytes": 391250174,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/north-carolina.pmtiles"
+    },
+    {
       "code": "ND",
       "name": "North Dakota",
       "file": "north-dakota.pmtiles",
