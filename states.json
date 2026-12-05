@@ -305,6 +305,13 @@
       "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/tennessee.pmtiles"
     },
     {
+      "code": "TX",
+      "name": "Texas",
+      "file": "texas.pmtiles",
+      "bytes": 732930106,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/texas.pmtiles"
+    },
+    {
       "code": "UT",
       "name": "Utah",
       "file": "utah.pmtiles",
