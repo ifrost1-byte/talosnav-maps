@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "note": "One PMTiles file per state. The app downloads a chosen state once during setup, keeps it on the device, and reads it offline with byte range requests.",
   "states": [
     {
@@ -16,6 +16,13 @@
       "file": "alaska.pmtiles",
       "bytes": 324554170,
       "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/alaska.pmtiles"
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "file": "arizona.pmtiles",
+      "bytes": 255321164,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/arizona.pmtiles"
     },
     {
       "code": "AR",
