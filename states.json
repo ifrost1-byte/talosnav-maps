@@ -95,6 +95,13 @@
       "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/idaho.pmtiles"
     },
     {
+      "code": "IL",
+      "name": "Illinois",
+      "file": "illinois.pmtiles",
+      "bytes": 313383479,
+      "url": "https://github.com/ifrost1-byte/talosnav-maps/releases/download/v1/illinois.pmtiles"
+    },
+    {
       "code": "IN",
       "name": "Indiana",
       "file": "indiana.pmtiles",
